@@ -470,6 +470,7 @@ footer a{color:#7A5034!important}
 .tc .bk small{color:#8B5E3C!important;font-weight:bold}
 img:not(.hphoto):not([src*="logo"]):not([alt^="Buchcover"]){filter:brightness(1.12) contrast(.96) saturate(.94)}
 #f p.fmail{font-size:13.5px!important;line-height:1.5;color:#6B5444!important;margin:4px 0 0}#f p.fmail a{color:#8B5E3C!important}
+#f .thx{text-align:center;padding:28px 8px;outline:none}#f .thx h3{font-size:30px;margin:14px 0 10px}#f .thx p{font-size:17px!important;color:#5A4232!important;margin:0 auto 10px;max-width:34ch}#f .thx p.sm{font-size:14px!important;color:#8B5E3C!important}#f .thx .tsun{width:74px;height:74px;margin:0 auto;border-radius:50%;background:radial-gradient(circle,#F6E3B4 0 38%,#C9A24A 39% 46%,transparent 47%),conic-gradient(from 0deg,#F6E3B4 0 6%,transparent 6% 12.5%,#F6E3B4 12.5% 18.5%,transparent 18.5% 25%,#F6E3B4 25% 31%,transparent 31% 37.5%,#F6E3B4 37.5% 43.5%,transparent 43.5% 50%,#F6E3B4 50% 56%,transparent 56% 62.5%,#F6E3B4 62.5% 68.5%,transparent 68.5% 75%,#F6E3B4 75% 81%,transparent 81% 87.5%,#F6E3B4 87.5% 93.5%,transparent 93.5%);animation:thxin .7s ease-out}@keyframes thxin{from{transform:scale(.6) rotate(-40deg);opacity:0}}@media(prefers-reduced-motion:reduce){#f .thx .tsun{animation:none}}
 </style>
 <script>const IM={"hero-adler": "img/inka-nitsch-schamanische-wegbegleiterin-worms.webp", "adler-brett": "img/inka-nitsch-der-adler-in-dir-ist-die-freiheit.webp", "baerlauch-inka": "img/inka-nitsch-baerlauchwald-natur-kraft-tanken.webp", "buch-krebs": "img/inka-nitsch-autorin-buch-krebs-eine-chance-zum-leben.webp", "cover-adlerfeder": "img/buchcover-haeuptling-adlerfeder-und-listiger-fuchs-inka-nitsch.webp", "cover-kraft": "img/buchcover-die-kraft-des-lebens-in-dir-inka-nitsch.webp", "ein-portrait": "img/inka-nitsch-portraet-schamanische-wegbegleiterin.webp", "ein-1": "img/inka-nitsch-kartenlegen.webp", "ein-2": "img/trommelkreis-garten-worms.webp", "ein-3": "img/vorbereitung-schamanischer-trommelabend.webp", "ein-4": "img/inka-nitsch-wolfsbild-praxis.webp", "ein-5": "img/gemeinsames-trommeln-im-gruenen.webp", "ein-6": "img/karten-fuer-kartenlegen.webp", "ein-7": "img/schamanisches-ritual-tipi.webp", "ein-8": "img/trommeln-am-feuer.webp", "ein-9": "img/schamanisches-trommelritual.webp", "ein-10": "img/inka-nitsch-trommeln-messe.webp", "ein-11": "img/trommelritual-westhofen-bei-worms.webp", "feuer": "img/schamanische-energiearbeit-trommelritual-feuer.webp", "grotte": "img/schamanisches-trommeln-grotte.webp", "gruppe": "img/schamanisches-ritual-gruppe-bewusstseinstraining.webp", "kartenlegen": "img/kartenlegen-mediale-lebensberatung-worms-inka-nitsch.webp", "kartentisch-inka": "img/inka-nitsch-kartentisch-kartenlegen-worms.webp", "kartentisch": "img/beratungsraum-kartenlegen-worms-wiesoppenheim.webp", "kontakt-inka": "img/inka-nitsch-kontakt-erstgespraech-kostenlos.webp", "natur-1": "img/trommelkreis-unter-freiem-himmel-worms.webp", "natur-inka": "img/inka-nitsch-sommer-natur.webp", "pferde": "img/ritual-mit-pferden-tipi-worms.webp", "praxisraum": "img/praxis-inkas-casa-del-lobo-worms-wiesoppenheim.webp", "trommel-inka": "img/heiltrommel-sitzung-djembe-inka-nitsch-worms.webp", "trommel-wolf": "img/wolfsreise-schamanisches-trommel-coaching-wolfstrommel.webp", "woelfe": "img/manifestationsrituale-inka-nitsch-vollmond.webp"};</script>
 </head>
@@ -697,15 +698,17 @@ img:not(.hphoto):not([src*="logo"]):not([alt^="Buchcover"]){filter:brightness(1.
 </div>
 <figure class="kpic"><img src="img/inka-nitsch-kontakt-erstgespraech-kostenlos.webp" alt="Inka Nitsch lächelnd in ihrer Praxis, hinter ihr eine Trommel und Bilder mit Lichterkette" loading="lazy" width="800" height="1066" decoding="async"><figcaption>Inka freut sich auf dich</figcaption></figure>
 </div>
-<form id="f">
+<form id="f" name="rueckruf" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="rueckruf">
+<p class="hp" hidden><label>Nicht ausfüllen<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <h3>Rückruf anfragen</h3>
-<label for="n">Dein Vorname<input id="n" type="text" autocomplete="given-name"></label>
-<label for="c">Telefon oder E-Mail<input id="c" type="text"></label>
-<label for="t">Worum geht es?<select id="t"><option>Kartenlegen</option><option>Heiltrommel</option><option>Energiearbeit</option><option>Ritual</option><option>Weiß ich noch nicht</option></select></label>
-<label class="cb"><input type="checkbox" id="ok"> Einverstanden mit der Verarbeitung meiner Daten gemäß Datenschutzerklärung.</label>
+<label for="n">Dein Vorname<input id="n" name="vorname" type="text" autocomplete="given-name"></label>
+<label for="c">Telefon oder E-Mail<input id="c" name="kontakt" type="text" autocomplete="tel"></label>
+<label for="t">Worum geht es?<select id="t" name="thema"><option>Kartenlegen</option><option>Heiltrommel</option><option>Energiearbeit</option><option>Ritual</option><option>Weiß ich noch nicht</option></select></label>
+<label class="cb"><input type="checkbox" id="ok" name="datenschutz" value="ja"> Einverstanden mit der Verarbeitung meiner Daten gemäß Datenschutzerklärung.</label>
 <button class="btn p" type="submit">Kostenloses Gespräch anfragen</button>
 <p id="msg" role="status"></p>
-<p class="fmail">Öffnet dein E-Mail-Programm. Klappt das nicht, schreib einfach an <a href="mailto:mail@inkasapientelupa.de?subject=R%C3%BCckruf-Anfrage">mail@inkasapientelupa.de</a>.</p>
+<p class="fmail">Lieber direkt? Schreib an <a href="mailto:mail@inkasapientelupa.de?subject=R%C3%BCckruf-Anfrage">mail@inkasapientelupa.de</a>.</p>
 </form>
 </div></section>
 </main>
@@ -765,7 +768,18 @@ opts.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
 [...opts.children].forEach(x=>x.setAttribute('aria-pressed',x===b));
 const f=finder[b.dataset.i];
 res.innerHTML=`<img src="${IM[f.i]}" alt="${f.t} mit Inka Nitsch" loading="lazy"><div><small style="color:var(--blue);font-weight:600">Meine Empfehlung für dich</small><h3 style="font-size:24px">${f.t}</h3><p style="color:var(--soft)">${f.d}</p><a class="btn p" href="#kontakt">Kostenlos besprechen</a></div>`;});
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i),m=g('msg');if(!g('ok').checked){m.textContent='Bitte bestätige kurz den Datenschutz-Hinweis.';g('ok').focus();return}const n=g('n').value.trim(),c=g('c').value.trim(),t=g('t').value;const sub='Rückruf-Anfrage: '+t;const body='Hallo Inka,\n\nbitte ruf mich für ein kostenloses Erstgespräch zurück.\n\nVorname: '+(n||'-')+'\nTelefon oder E-Mail: '+(c||'-')+'\nWorum es geht: '+t+'\n\nViele Grüße\n'+n;location.href='mailto:mail@inkasapientelupa.de?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);m.textContent='Dein E-Mail-Programm öffnet sich mit der fertigen Nachricht. Bitte dort noch auf Senden tippen.'});
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,g=i=>document.getElementById(i),m=g('msg'),btn=f.querySelector('button');
+if(!g('c').value.trim()){m.textContent='Bitte gib eine Telefonnummer oder E-Mail an, damit Inka dich erreicht.';g('c').focus();return}
+if(!g('ok').checked){m.textContent='Bitte bestätige kurz den Datenschutz-Hinweis.';g('ok').focus();return}
+const name=g('n').value.trim(),done=demo=>{const card=document.createElement('div');card.className='thx';card.setAttribute('role','status');card.tabIndex=-1;
+const h=document.createElement('h3');h.textContent=name?'Danke, '+name+'!':'Danke für deine Nachricht!';
+const p1=document.createElement('p');p1.textContent='Deine Anfrage ist bei Inka angekommen. Sie meldet sich in den nächsten Tagen bei dir für dein kostenloses Erstgespräch.';
+const p2=document.createElement('p');p2.className='sm';p2.textContent=demo?'Vorschau: Hier wurde nichts gesendet. Auf der echten Seite geht die Anfrage an Inka.':'Bis bald, und hab einen schönen Tag.';
+card.append(Object.assign(document.createElement('div'),{className:'tsun',ariaHidden:'true'}),h,p1,p2);f.replaceChildren(card);card.focus()};
+if(!/netlify\.app$|inkasapientelupa\.de$/.test(location.hostname)){done(true);return}
+btn.disabled=true;m.textContent='Wird gesendet …';
+try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});if(!r.ok)throw 0;done(false)}
+catch(_){btn.disabled=false;m.innerHTML='Das hat leider nicht geklappt. Schreib Inka gern direkt an <a href="mailto:mail@inkasapientelupa.de?subject=R%C3%BCckruf-Anfrage">mail@inkasapientelupa.de</a>.'}});
 }
 </script>
 <script>
