@@ -469,6 +469,7 @@ footer a{color:#7A5034!important}
 .tc .bk svg circle[fill]{fill:#F6E3B4!important}
 .tc .bk small{color:#8B5E3C!important;font-weight:bold}
 img:not(.hphoto):not([src*="logo"]):not([alt^="Buchcover"]){filter:brightness(1.12) contrast(.96) saturate(.94)}
+#f p.fmail{font-size:13.5px!important;line-height:1.5;color:#6B5444!important;margin:4px 0 0}#f p.fmail a{color:#8B5E3C!important}
 </style>
 <script>const IM={"hero-adler": "img/inka-nitsch-schamanische-wegbegleiterin-worms.webp", "adler-brett": "img/inka-nitsch-der-adler-in-dir-ist-die-freiheit.webp", "baerlauch-inka": "img/inka-nitsch-baerlauchwald-natur-kraft-tanken.webp", "buch-krebs": "img/inka-nitsch-autorin-buch-krebs-eine-chance-zum-leben.webp", "cover-adlerfeder": "img/buchcover-haeuptling-adlerfeder-und-listiger-fuchs-inka-nitsch.webp", "cover-kraft": "img/buchcover-die-kraft-des-lebens-in-dir-inka-nitsch.webp", "ein-portrait": "img/inka-nitsch-portraet-schamanische-wegbegleiterin.webp", "ein-1": "img/inka-nitsch-kartenlegen.webp", "ein-2": "img/trommelkreis-garten-worms.webp", "ein-3": "img/vorbereitung-schamanischer-trommelabend.webp", "ein-4": "img/inka-nitsch-wolfsbild-praxis.webp", "ein-5": "img/gemeinsames-trommeln-im-gruenen.webp", "ein-6": "img/karten-fuer-kartenlegen.webp", "ein-7": "img/schamanisches-ritual-tipi.webp", "ein-8": "img/trommeln-am-feuer.webp", "ein-9": "img/schamanisches-trommelritual.webp", "ein-10": "img/inka-nitsch-trommeln-messe.webp", "ein-11": "img/trommelritual-westhofen-bei-worms.webp", "feuer": "img/schamanische-energiearbeit-trommelritual-feuer.webp", "grotte": "img/schamanisches-trommeln-grotte.webp", "gruppe": "img/schamanisches-ritual-gruppe-bewusstseinstraining.webp", "kartenlegen": "img/kartenlegen-mediale-lebensberatung-worms-inka-nitsch.webp", "kartentisch-inka": "img/inka-nitsch-kartentisch-kartenlegen-worms.webp", "kartentisch": "img/beratungsraum-kartenlegen-worms-wiesoppenheim.webp", "kontakt-inka": "img/inka-nitsch-kontakt-erstgespraech-kostenlos.webp", "natur-1": "img/trommelkreis-unter-freiem-himmel-worms.webp", "natur-inka": "img/inka-nitsch-sommer-natur.webp", "pferde": "img/ritual-mit-pferden-tipi-worms.webp", "praxisraum": "img/praxis-inkas-casa-del-lobo-worms-wiesoppenheim.webp", "trommel-inka": "img/heiltrommel-sitzung-djembe-inka-nitsch-worms.webp", "trommel-wolf": "img/wolfsreise-schamanisches-trommel-coaching-wolfstrommel.webp", "woelfe": "img/manifestationsrituale-inka-nitsch-vollmond.webp"};</script>
 </head>
@@ -691,7 +692,7 @@ img:not(.hphoto):not([src*="logo"]):not([alt^="Buchcover"]){filter:brightness(1.
 <div class="links">
 <a class="btn p" href="#kontakt">Jetzt anrufen: Telefonnummer</a>
 <a class="btn o" href="#kontakt">Per WhatsApp schreiben</a>
-<span>mail@inkasapientelupa.de</span>
+<a href="mailto:mail@inkasapientelupa.de?subject=Anfrage%20an%20Inka">mail@inkasapientelupa.de</a>
 <span style="font-size:15px;color:#8B5E3C">Praxis in 67551 Worms-Wiesoppenheim · Termine nach Vereinbarung</span>
 </div>
 <figure class="kpic"><img src="img/inka-nitsch-kontakt-erstgespraech-kostenlos.webp" alt="Inka Nitsch lächelnd in ihrer Praxis, hinter ihr eine Trommel und Bilder mit Lichterkette" loading="lazy" width="800" height="1066" decoding="async"><figcaption>Inka freut sich auf dich</figcaption></figure>
@@ -704,6 +705,7 @@ img:not(.hphoto):not([src*="logo"]):not([alt^="Buchcover"]){filter:brightness(1.
 <label class="cb"><input type="checkbox" id="ok"> Einverstanden mit der Verarbeitung meiner Daten gemäß Datenschutzerklärung.</label>
 <button class="btn p" type="submit">Kostenloses Gespräch anfragen</button>
 <p id="msg" role="status"></p>
+<p class="fmail">Öffnet dein E-Mail-Programm. Klappt das nicht, schreib einfach an <a href="mailto:mail@inkasapientelupa.de?subject=R%C3%BCckruf-Anfrage">mail@inkasapientelupa.de</a>.</p>
 </form>
 </div></section>
 </main>
@@ -763,7 +765,7 @@ opts.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
 [...opts.children].forEach(x=>x.setAttribute('aria-pressed',x===b));
 const f=finder[b.dataset.i];
 res.innerHTML=`<img src="${IM[f.i]}" alt="${f.t} mit Inka Nitsch" loading="lazy"><div><small style="color:var(--blue);font-weight:600">Meine Empfehlung für dich</small><h3 style="font-size:24px">${f.t}</h3><p style="color:var(--soft)">${f.d}</p><a class="btn p" href="#kontakt">Kostenlos besprechen</a></div>`;});
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Im Entwurf ist das Formular noch nicht aktiv.'});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i),m=g('msg');if(!g('ok').checked){m.textContent='Bitte bestätige kurz den Datenschutz-Hinweis.';g('ok').focus();return}const n=g('n').value.trim(),c=g('c').value.trim(),t=g('t').value;const sub='Rückruf-Anfrage: '+t;const body='Hallo Inka,\n\nbitte ruf mich für ein kostenloses Erstgespräch zurück.\n\nVorname: '+(n||'-')+'\nTelefon oder E-Mail: '+(c||'-')+'\nWorum es geht: '+t+'\n\nViele Grüße\n'+n;location.href='mailto:mail@inkasapientelupa.de?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);m.textContent='Dein E-Mail-Programm öffnet sich mit der fertigen Nachricht. Bitte dort noch auf Senden tippen.'});
 }
 </script>
 <script>
