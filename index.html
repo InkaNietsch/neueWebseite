@@ -472,6 +472,22 @@ img:not(.hphoto):not([src*="logo"]):not([alt^="Buchcover"]){filter:brightness(1.
 #f p.fmail{font-size:13.5px!important;line-height:1.5;color:#6B5444!important;margin:4px 0 0}#f p.fmail a{color:#8B5E3C!important}
 #f .thx{text-align:center;padding:28px 8px;outline:none}#f .thx h3{font-size:30px;margin:14px 0 10px}#f .thx p{font-size:17px!important;color:#5A4232!important;margin:0 auto 10px;max-width:34ch}#f .thx p.sm{font-size:14px!important;color:#8B5E3C!important}#f .thx .tsun{width:74px;height:74px;margin:0 auto;border-radius:50%;background:radial-gradient(circle,#F6E3B4 0 38%,#C9A24A 39% 46%,transparent 47%),conic-gradient(from 0deg,#F6E3B4 0 6%,transparent 6% 12.5%,#F6E3B4 12.5% 18.5%,transparent 18.5% 25%,#F6E3B4 25% 31%,transparent 31% 37.5%,#F6E3B4 37.5% 43.5%,transparent 43.5% 50%,#F6E3B4 50% 56%,transparent 56% 62.5%,#F6E3B4 62.5% 68.5%,transparent 68.5% 75%,#F6E3B4 75% 81%,transparent 81% 87.5%,#F6E3B4 87.5% 93.5%,transparent 93.5%);animation:thxin .7s ease-out}@keyframes thxin{from{transform:scale(.6) rotate(-40deg);opacity:0}}@media(prefers-reduced-motion:reduce){#f .thx .tsun{animation:none}}
 .sli figure.card{margin:0}.sli .card .who{margin:0}
+.mbtn,.navcta{display:none}
+@media (max-width:900px){
+header .wrap{flex-wrap:nowrap;min-height:64px}
+header img{height:40px}
+header .wrap>.btn.p{display:none}
+.mbtn{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:48px;height:48px;padding:0 12px;margin-right:-8px;border:0;border-radius:12px;background:transparent;cursor:pointer}
+.mbtn span{display:block;height:2.5px;border-radius:2px;background:#4A3222;transition:transform .25s,opacity .2s}
+header.open .mbtn span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+header.open .mbtn span:nth-child(2){opacity:0}
+header.open .mbtn span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+header.open nav{display:flex;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:#FFFDF9;border-bottom:1px solid #E8DCC8;box-shadow:0 18px 30px rgba(74,50,34,.12);padding:6px 20px 22px;max-height:calc(100vh - 64px);overflow-y:auto;font-size:17px;animation:navin .2s ease-out}
+header.open nav a{padding:14px 4px;border-bottom:1px solid #EFE3D2;color:#4A3222}
+header.open nav a.navcta{display:flex;margin-top:18px;border:0;color:#fff;padding:12px 26px}
+}
+@keyframes navin{from{opacity:0;transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){header.open nav{animation:none}.mbtn span{transition:none}}
 </style>
 <script>const IM={"hero-adler": "img/inka-nitsch-schamanische-wegbegleiterin-worms.webp", "adler-brett": "img/inka-nitsch-der-adler-in-dir-ist-die-freiheit.webp", "baerlauch-inka": "img/inka-nitsch-baerlauchwald-natur-kraft-tanken.webp", "buch-krebs": "img/inka-nitsch-autorin-buch-krebs-eine-chance-zum-leben.webp", "cover-adlerfeder": "img/buchcover-haeuptling-adlerfeder-und-listiger-fuchs-inka-nitsch.webp", "cover-kraft": "img/buchcover-die-kraft-des-lebens-in-dir-inka-nitsch.webp", "ein-portrait": "img/inka-nitsch-portraet-schamanische-wegbegleiterin.webp", "ein-1": "img/inka-nitsch-kartenlegen.webp", "ein-2": "img/trommelkreis-garten-worms.webp", "ein-3": "img/vorbereitung-schamanischer-trommelabend.webp", "ein-4": "img/inka-nitsch-wolfsbild-praxis.webp", "ein-5": "img/gemeinsames-trommeln-im-gruenen.webp", "ein-6": "img/karten-fuer-kartenlegen.webp", "ein-7": "img/schamanisches-ritual-tipi.webp", "ein-8": "img/trommeln-am-feuer.webp", "ein-9": "img/schamanisches-trommelritual.webp", "ein-10": "img/inka-nitsch-trommeln-messe.webp", "ein-11": "img/trommelritual-westhofen-bei-worms.webp", "feuer": "img/schamanische-energiearbeit-trommelritual-feuer.webp", "grotte": "img/schamanisches-trommeln-grotte.webp", "gruppe": "img/schamanisches-ritual-gruppe-bewusstseinstraining.webp", "kartenlegen": "img/kartenlegen-mediale-lebensberatung-worms-inka-nitsch.webp", "kartentisch-inka": "img/inka-nitsch-kartentisch-kartenlegen-worms.webp", "kartentisch": "img/beratungsraum-kartenlegen-worms-wiesoppenheim.webp", "kontakt-inka": "img/inka-nitsch-kontakt-erstgespraech-kostenlos.webp", "natur-1": "img/trommelkreis-unter-freiem-himmel-worms.webp", "natur-inka": "img/inka-nitsch-sommer-natur.webp", "pferde": "img/ritual-mit-pferden-tipi-worms.webp", "praxisraum": "img/praxis-inkas-casa-del-lobo-worms-wiesoppenheim.webp", "trommel-inka": "img/heiltrommel-sitzung-djembe-inka-nitsch-worms.webp", "trommel-wolf": "img/wolfsreise-schamanisches-trommel-coaching-wolfstrommel.webp", "woelfe": "img/manifestationsrituale-inka-nitsch-vollmond.webp"};</script>
 </head>
@@ -480,7 +496,8 @@ img:not(.hphoto):not([src*="logo"]):not([alt^="Buchcover"]){filter:brightness(1.
 <div class="draft">Entwurf zur Vorschau · Preise sind Platzhalter</div>
 <header><div class="wrap">
 <a href="#top" aria-label="Startseite"><img src="img/logo-inkas-casa-del-lobo.png" alt="Logo Inkas Casa del Lobo, schamanische Wegbegleiterin Inka Nitsch in Worms" width="600" height="214" decoding="async"></a>
-<nav aria-label="Hauptmenü"><a href="#angebote">Angebote</a><a href="#ablauf">Ablauf</a><a href="#ueber">Über mich</a><a href="#buecher">Bücher</a><a href="#termine">Termine</a><a href="#fragen">Fragen</a></nav>
+<button class="mbtn" type="button" aria-expanded="false" aria-controls="hnav" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+<nav id="hnav" aria-label="Hauptmenü"><a href="#angebote">Angebote</a><a href="#ablauf">Ablauf</a><a href="#ueber">Über mich</a><a href="#buecher">Bücher</a><a href="#termine">Termine</a><a href="#fragen">Fragen</a><a class="btn p navcta" href="#kontakt">Kostenloses Erstgespräch</a></nav>
 <a class="btn p" href="#kontakt">Kostenloses Erstgespräch</a>
 </div></header>
 
@@ -837,6 +854,15 @@ const one=cur.map(e=>`<a href="${e.h}"><span class="dt">${e.dt}</span><b>${e.t}<
 let rep=one;while(rep.split('<a ').length-1<3)rep+=one;
 document.getElementById('evm').innerHTML=rep+rep;
 })();
+</script>
+<script>
+{const h=document.querySelector('header'),b=h.querySelector('.mbtn'),n=document.getElementById('hnav');
+const set=o=>{h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen')};
+b.addEventListener('click',()=>set(!h.classList.contains('open')));
+n.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus()}});
+document.addEventListener('click',e=>{if(h.classList.contains('open')&&!h.contains(e.target))set(false)});
+matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)set(false)});}
 </script>
 </body>
 </html>
