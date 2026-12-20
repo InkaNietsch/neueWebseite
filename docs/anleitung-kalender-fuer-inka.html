@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anleitung: Kalender für die Webseite</title>
+<meta name="claude:search" content="Schritt-für-Schritt-Anleitung, wie man in Google Kalender einen eigenen öffentlichen Kalender für Webseiten-Termine anlegt und die öffentliche iCal-Adresse findet. Helle, warme Seite mit nummerierten Schritten und Warnhinweisen, zum Ausdrucken geeignet.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FFFDF9,#1F1712);--card:light-dark(#fff,#2A2019);--ink:light-dark(#4A3222,#F3E9DC);--soft:light-dark(#6B5444,#CDBBA8);--line:light-dark(#EADBC2,#3A2C22);--acc:light-dark(#A85E38,#E9A27C);--gold:light-dark(#F6E3B4,#4A3A22);--warn:light-dark(#FBEDE4,#3A2219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Verdana,Geneva,system-ui,sans-serif;overflow-x:clip}
+.top{background:var(--gold);padding:40px 20px 34px}
+.wrap{max-width:760px;margin:0 auto}
+h1,h2{font-family:Lora,Georgia,serif;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,6vw,44px)}
+.top p{margin:12px 0 0;max-width:60ch}
+main{padding:28px 20px 56px}
+.why{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-bottom:28px}
+.why b{color:var(--acc)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:16px;counter-reset:s}
+ol>li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px 20px 78px;position:relative}
+ol>li::before{content:counter(s);position:absolute;left:20px;top:18px;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;font:600 20px/40px Lora,serif;text-align:center}
+h2{font-size:22px;margin-bottom:6px}
+li p{margin:6px 0 0}
+.ui{font-weight:700;background:var(--gold);border-radius:6px;padding:1px 7px;white-space:nowrap}
+code{font-size:14px;background:var(--gold);border-radius:6px;padding:2px 6px;overflow-wrap:anywhere}
+.warn{background:var(--warn);border-left:4px solid var(--acc);border-radius:0 12px 12px 0;padding:12px 16px;margin-top:12px;font-size:16px}
+.done{margin-top:28px;background:var(--card);border:2px solid var(--acc);border-radius:18px;padding:20px 22px}
+.done h2{color:var(--acc)}
+.done p{margin:8px 0 0}
+@media(max-width:520px){ol>li{padding:70px 18px 18px}ol>li::before{left:18px;top:16px}}
+@media print{.top{background:none;padding-top:0}ol>li,.why,.done{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<h1>Deine Termine auf die Webseite bringen</h1>
+<p>Liebe Inka, in 10 Minuten richtest du einen eigenen Kalender ein. Alles, was du dort einträgst, erscheint später automatisch auf deiner Webseite.</p>
+</div></header>
+<main><div class="wrap">
+<div class="why"><b>Wichtig vorab:</b> Wir machen <b>nicht</b> deinen normalen Kalender öffentlich, sonst könnte jeder deine privaten Termine und die Termine mit deinen Kundinnen sehen. Du legst einen <b>zweiten Kalender</b> nur für öffentliche Veranstaltungen an. Das geht am besten am <b>Computer</b>, nicht in der Handy-App.</div>
+<ol>
+<li><h2>Google Kalender öffnen</h2><p>Öffne am Computer im Browser <b>calendar.google.com</b> und melde dich mit deinem Google-Konto an.</p></li>
+<li><h2>Neuen Kalender anlegen</h2><p>Links unten siehst du <span class="ui">Weitere Kalender</span>. Klick daneben auf das <span class="ui">+</span> und dann auf <span class="ui">Neuen Kalender erstellen</span>.</p></li>
+<li><h2>Namen eingeben</h2><p>Als Name schreibst du <b>Inka – Öffentliche Termine</b>. Die Zeitzone ist <b>Berlin</b>. Dann klickst du auf <span class="ui">Kalender erstellen</span>.</p></li>
+<li><h2>Einstellungen öffnen</h2><p>Klick oben links auf den Pfeil zurück. Fahr links in der Liste mit der Maus über <b>Inka – Öffentliche Termine</b>, klick auf die <span class="ui">drei Punkte ⋮</span> und dann auf <span class="ui">Einstellungen und Freigabe</span>.</p></li>
+<li><h2>Kalender öffentlich machen</h2><p>Such den Abschnitt <span class="ui">Zugriffsberechtigungen für Termine</span>. Setz den Haken bei <span class="ui">Öffentlich freigeben</span> und bestätige den Hinweis mit <span class="ui">OK</span>. Daneben wählst du <span class="ui">Alle Termindetails anzeigen</span>.</p>
+<div class="warn">Prüf oben auf der Seite, dass dort wirklich <b>Inka – Öffentliche Termine</b> steht und nicht dein normaler Kalender.</div></li>
+<li><h2>Die Adresse kopieren</h2><p>Scroll weiter nach unten bis <span class="ui">Kalender integrieren</span>. Dort steht <span class="ui">Öffentliche Adresse im iCal-Format</span>. Klick auf das Kopieren-Symbol daneben. Die Adresse endet auf <code>/public/basic.ics</code>.</p>
+<div class="warn">Bitte <b>nicht</b> die „Geheime Adresse im iCal-Format“ nehmen. Die ist nur für dich und soll niemand bekommen.</div></li>
+<li><h2>Adresse schicken</h2><p>Füg die kopierte Adresse in eine E-Mail oder WhatsApp-Nachricht ein und schick sie an die Person, die deine Webseite betreut.</p></li>
+</ol>
+<div class="done"><h2>So trägst du ab jetzt Termine ein</h2>
+<p>Leg einen Termin wie gewohnt an. Bevor du speicherst, wählst du unten beim Kalender <b>Inka – Öffentliche Termine</b> aus.</p>
+<p>Titel, Datum, Uhrzeit, Ort und Beschreibung sind dann für alle sichtbar. Schreib dort also nichts Privates hinein, zum Beispiel keine Namen von Kundinnen.</p></div>
+</div></main>
+</body>
+</html>
