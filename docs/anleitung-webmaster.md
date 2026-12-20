@@ -94,7 +94,7 @@ Dafür sorgen: WebP-Bilder in passender Größe, Breite und Höhe an jedem Bild,
 
 ## 7. Vor dem Livegang noch eintragen
 - Telefonnummer (Button „Jetzt anrufen“, WhatsApp-Link und im JSON-LD/llms.txt statt „TELEFONNUMMER“)
-- Preise (Wolfsreise „ab XX €“)
+- Preise: bewusst weggelassen (Wolfsreise zeigt nur „90 Min.“)
 - Echte Kundenstimmen mit Einverständnis statt der Beispieltexte, danach die Hinweise „Beispieltext“ und die Leiste „Entwurf zur Vorschau“ entfernen
 - Rückrufformular an ein Formular-Plugin anbinden (z. B. Elementor Form), Datenschutz-Checkbox bleibt
 - Links im Fußbereich (Impressum, Datenschutz, Blog, Bezahlung) auf die echten Seiten setzen

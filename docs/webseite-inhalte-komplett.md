@@ -309,7 +309,7 @@ Musik, besonders der Klang der Trommel, kann uns helfen, uns selbst besser wahrz
 
 Was hört deine Seele, wenn alles still wird?
 
-Bei der Wolfsreise führt dich meine Trommel auf eine innere Reise. Du gehst mit einer Frage hinein und kommen mit Bildern, Gefühlen und Impulsen zurück, die wir gemeinsam deuten.
+Bei der Wolfsreise führt dich meine Trommel auf eine innere Reise. Du gehst mit einer Frage hinein und kommst mit Bildern, Gefühlen und Impulsen zurück, die wir gemeinsam deuten.
 
 - Dein Anliegen klären: Wohin soll die Reise gehen?
 
